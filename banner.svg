@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="290" viewBox="0 0 1200 290">
+<title>Anthony Chaaya · Software developer</title>
+<defs><linearGradient id="sky" x2="1" y2=".4"><stop stop-color="#061424"/><stop offset="1" stop-color="#0c3041"/></linearGradient><linearGradient id="wave"><stop stop-color="#0c3041"/><stop offset=".5" stop-color="#00edd1"/><stop offset="1" stop-color="#859cfd"/></linearGradient></defs>
+<rect width="1200" height="290" rx="18" fill="url(#sky)"/>
+<g fill="none" stroke="url(#wave)" stroke-width="2"><path d="M530 305 C770 320 835 -158 1060 92 S1340 255 1410 54"/>
+<path d="M530 308 C770 308 835 -137 1060 97 S1340 255 1410 54"/>
+<path d="M530 311 C770 296 835 -116 1060 102 S1340 255 1410 54"/>
+<path d="M530 314 C770 284 835 -95 1060 107 S1340 255 1410 54"/>
+<path d="M530 317 C770 272 835 -74 1060 112 S1340 255 1410 54"/>
+<path d="M530 320 C770 260 835 -53 1060 117 S1340 255 1410 54"/>
+<path d="M530 323 C770 248 835 -32 1060 122 S1340 255 1410 54"/>
+<path d="M530 326 C770 236 835 -11 1060 127 S1340 255 1410 54"/>
+<path d="M530 329 C770 224 835 10 1060 132 S1340 255 1410 54"/>
+<path d="M530 332 C770 212 835 31 1060 137 S1340 255 1410 54"/>
+<path d="M530 335 C770 200 835 52 1060 142 S1340 255 1410 54"/>
+<path d="M530 338 C770 188 835 73 1060 147 S1340 255 1410 54"/>
+<path d="M530 341 C770 176 835 94 1060 152 S1340 255 1410 54"/>
+<path d="M530 344 C770 164 835 115 1060 157 S1340 255 1410 54"/>
+<path d="M530 347 C770 152 835 136 1060 162 S1340 255 1410 54"/>
+<path d="M530 350 C770 140 835 157 1060 167 S1340 255 1410 54"/>
+<path d="M530 353 C770 128 835 178 1060 172 S1340 255 1410 54"/>
+<path d="M530 356 C770 116 835 199 1060 177 S1340 255 1410 54"/>
+<path d="M530 359 C770 104 835 220 1060 182 S1340 255 1410 54"/>
+<path d="M530 362 C770 92 835 241 1060 187 S1340 255 1410 54"/>
+<path d="M530 365 C770 80 835 262 1060 192 S1340 255 1410 54"/>
+<path d="M530 368 C770 68 835 283 1060 197 S1340 255 1410 54"/>
+<path d="M530 371 C770 56 835 304 1060 202 S1340 255 1410 54"/>
+<path d="M530 374 C770 44 835 325 1060 207 S1340 255 1410 54"/>
+<path d="M530 377 C770 32 835 346 1060 212 S1340 255 1410 54"/>
+<path d="M530 380 C770 20 835 367 1060 217 S1340 255 1410 54"/>
+<path d="M530 383 C770 8 835 388 1060 222 S1340 255 1410 54"/>
+<path d="M530 386 C770 -4 835 409 1060 227 S1340 255 1410 54"/>
+<path d="M530 389 C770 -16 835 430 1060 232 S1340 255 1410 54"/></g>
+<g font-family="Arial, Helvetica, sans-serif"><text x="62" y="96" fill="#43ebd3" font-size="22" font-weight="bold" letter-spacing="5">SOFTWARE DEVELOPER</text>
+<text x="58" y="186" font-size="76" font-weight="bold" letter-spacing="-3" fill="#fafcff">Anthony Chaaya</text>
+<path d="M62 224h76" stroke="#0be7c4" stroke-width="6"/></g></svg>
