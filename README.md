@@ -1,16 +1,15 @@
-# Anthony Chaaya
+![Anthony Chaaya — Software developer](./banner.svg)
 
-Engineering student at **USJ–ESIB** and founder of [Calvemor](https://github.com/Calvemor).
+I’m an engineering student at **USJ–ESIB** and the founder of [Calvemor](https://github.com/Calvemor). I build desktop software, study tools, and games.
 
-I build desktop software and games. My university work also shapes the tools I make for studying, especially the part between reading a chapter and solving a problem on my own.
+## Selected projects
 
-## What I’m building
+| Project | What I’m building |
+|:---|:---|
+| **[Isoya](https://github.com/Calvemor/isoya-showcase)** | A desktop assistant that turns a conversation into a project plan and a list of tasks for today. |
+| **[Spoiler Note](https://github.com/Calvemor/spoiler-note-showcase)** | A study tool that lets you try a problem from your notes before revealing a worked solution. |
 
-- **Study tools** that turn course notes into short practice sessions with worked examples and feedback.
-- **Desktop apps** that bring project plans, daily tasks, and an AI assistant into one workspace.
-- **Games and mods** where I experiment with combat, exploration, and progression.
-
-I work with TypeScript, JavaScript, and Rust for desktop software, and GDScript in Godot for games.
+I use TypeScript, JavaScript, and Rust for desktop software. In Godot, I use GDScript to experiment with combat, exploration, and progression.
 
 ## Explore Calvemor
 
