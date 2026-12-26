@@ -1,16 +1,17 @@
-## Hi there 👋
+# Anthony Chaaya
 
-<!--
-**AnthonyChaaya/AnthonyChaaya** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Engineering student at **USJ–ESIB** and founder of [Calvemor](https://github.com/Calvemor).
 
-Here are some ideas to get you started:
+I build desktop software and games. My university work also shapes the tools I make for studying, especially the part between reading a chapter and solving a problem on my own.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I’m building
+
+- **Study tools** that turn course notes into short practice sessions with worked examples and feedback.
+- **Desktop apps** that bring project plans, daily tasks, and an AI assistant into one workspace.
+- **Games and mods** where I experiment with combat, exploration, and progression.
+
+I work with TypeScript, JavaScript, and Rust for desktop software, and GDScript in Godot for games.
+
+## Explore Calvemor
+
+[Software](https://github.com/Calvemor) · [Independent games](https://github.com/Calvemor-Studios) · [Minecraft mods](https://github.com/Calvemor-Minecraft) · [Roblox games](https://github.com/Calvemor-Roblox)
